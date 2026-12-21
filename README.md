@@ -24,6 +24,7 @@ My favorite macOS applications
 - [Numi](https://numi.app/)
 - [Quick View Calendar](https://itunes.apple.com/app/id1087080039)
 - [Rectangle](https://rectangleapp.com/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Rocket](https://matthewpalmer.net/rocket/)
 - [RunCat](https://itunes.apple.com/app/id1429033973)
 - [SecretDesktop](https://itunes.apple.com/app/id1469900735)
